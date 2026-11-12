@@ -65,6 +65,12 @@ session_start();
 		      <td width="60%" style="color:#FFFFFF;"><b>Item</b></td>
 		    </tr>
 
+                  <tr>
+		      <td>12 November 2026</td>
+		      <td>Monthly <a href="<?php echo $webhost;?>/dataaccess/access_eobs_months.php">E-OBS</a> updates released</td>
+		      </td>
+                    </tr>
+		    
                    <tr>
 		      <td>29 October 2026</td>
 		      <td><a href="<?php echo $webhost;?>/dataaccess/access_eobs.php">E-OBSv34.0e</a> has been released</td>
