@@ -79,7 +79,7 @@ session_start();
                       Northern Africa the station density for all
                       elements is low which result in a lower quality
                       of the E-OBS dataset over those regions. The low station density in these areas is
-                      also reflected in a higher uncertainty.
+                      also reflected in a higher uncertainty. The combination of a low station density at the edges of the E-OBS domain and a station ceasing operation (or data delivery to ECA&amp;D) can results in step changes over time which are unrealistic.
 		      <br><br>
 <a href="../images/knownissues/values_present_rr_example.png"><img alt="" src="../images/knownissues/values_present_rr_example.png" width="250px"></a>
 <br><br>
@@ -97,7 +97,7 @@ Example showing the average fraction of days per year for which precipitation da
 to the interpolation of E-OBS are usually not corrected for
 inhomogeneities (except for E-OBSv19.0eHOM). Also, the station density
 is not constant through time. <strong>Trend analyses</strong> should
-therefore be treated with caution.
+therefore be treated with caution. The combination of a low station density at the edges of the E-OBS domain and a station ceasing operation (or data delivery to ECA&amp;D) can result in spurious trends, like in northern Marocco where in 2006 a station drops out which leads to a large change in precipitation amount. An other example is south and central Greece where precipitation between 2005-2014 is lower than expected. (examples based on E-OBSv34.0e)
                      </p>
                   </div>
 
