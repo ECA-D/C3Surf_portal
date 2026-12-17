@@ -66,6 +66,13 @@ session_start();
 		    </tr>
 
                   <tr>
+		      <td>17 December 2026</td>
+		      <td>Monthly <a href="<?php echo $webhost;?>/dataaccess/access_eobs_months.php">E-OBS</a> updates released</td>
+		      </td>
+                    </tr>
+
+
+                  <tr>
 		      <td>12 November 2026</td>
 		      <td>Monthly <a href="<?php echo $webhost;?>/dataaccess/access_eobs_months.php">E-OBS</a> updates released</td>
 		      </td>
